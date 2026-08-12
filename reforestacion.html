@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reforestación Comunitaria</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="contenedor-app">
+    <h2>Simulador de Reforestación 🌱</h2>
+    <hr><br>
+    <div class="form-group">
+      <label>Número de voluntarios:</label>
+      <input type="number" id="voluntarios" min="1">
+    </div>
+    <div class="form-group">
+      <label>Árboles sembrados por voluntario:</label>
+      <input type="number" id="arboles" min="1">
+    </div>
+    <button class="btn" onclick="simularReforestacion()">Simular Siembra</button>
+
+    <div id="resultado" class="resultado" style="display:none;"></div>
+
+    <br>
+    <a href="index.html" class="btn btn-volver">Volver al Menú</a>
+  </div>
+
+  <script src="reforestacion.js"></script>
+</body>
+</html>
